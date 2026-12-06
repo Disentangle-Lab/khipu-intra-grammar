@@ -1,0 +1,21 @@
+{
+  "title": "Khipu Intra-Grammar: Within-Khipu Paired Permutations, Tabular Homology, and Cross-Group Summation in OKR v2.1.0",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "description": "Reproducible within-khipu paired permutation tests, color and numeric tabular homology (H3a, H3b), FDR controls, and cross-group exact summation tests (H5c) across the Open Khipu Repository (OKR v2.1.0). Companion to arXiv:2607.00185. Licensed under Apache-2.0 (see LICENSE and NOTICE).",
+  "keywords": [
+    "Inka khipu",
+    "quipu",
+    "Andean archaeology",
+    "within-khipu grammar",
+    "Open Khipu Repository",
+    "computational archaeology"
+  ]
+}

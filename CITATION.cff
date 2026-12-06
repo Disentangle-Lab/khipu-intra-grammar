@@ -1,23 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this code or within-khipu grammar analysis, please cite this repository."
-title: "khipu-intra-grammar: Within-Khipu Structural Grammar in the Open Khipu Repository (OKR v2.1.0)"
-version: "1.0.0"
-doi: 10.5281/zenodo.24619730
+message: "If you use this code or derived tables, please cite this repository."
 type: software
-date-released: "2026-11-27"
-license: MIT
-repository-code: "https://github.com/Disentangle-Lab/khipu-intra-grammar"
+title: "Khipu Intra-Grammar: Within-Khipu Paired Permutations, Tabular Homology, and Cross-Group Summation in OKR v2.1.0"
+version: "1.0.1"
+date-released: "2026-12-06"
 authors:
   - family-names: "Contreras"
     given-names: "Maria"
     affiliation: "Disentangle Lab"
-keywords:
-  - khipu
-  - quipu
-  - open-khipu-repository
-  - statistical-grammar
-  - digital-humanities
-references:
-  - type: dataset
-    title: "Open Khipu Repository (OKR v2.1.0)"
-    doi: "10.5281/zenodo.18025748"
+    orcid: "https://orcid.org/0009-0003-0749-4971"
+repository-code: "https://github.com/Disentangle-Lab/khipu-intra-grammar"
+url: "https://github.com/Disentangle-Lab/khipu-intra-grammar"
+doi: "10.5281/zenodo.24619730"
+license: "Apache-2.0"
