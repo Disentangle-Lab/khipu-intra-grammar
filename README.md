@@ -57,3 +57,8 @@ src/         pilot_h1_h2.py, controls_h1_h2_h3.py, deep_dive_fdr_h3.py,
 results/     versioned CSV tables (N_PERM = 1,000 / 500)
 figures/     publication PNG figures (200 DPI)
 ```
+
+## Author & Citation
+
+- **Author:** Maria Contreras (Disentangle Lab · ORCID: [0009-0003-0749-4971](https://orcid.org/0009-0003-0749-4971))
+- **Companion Paper:** [arXiv:2607.00185](https://arxiv.org/abs/2607.00185)
